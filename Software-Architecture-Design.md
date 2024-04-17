@@ -48,9 +48,14 @@ The below Data Flow Diagram clearly shows various processes associated with the 
 
 Diagram 1: Data Flow Diagram
 
+![image](https://github.com/Keshav7802/Hall-Booking-Management/assets/89742029/59e4de9a-6fd6-491b-9ccb-38edeb2f5068)
+
 Diagram 2: Targeted Users for our application
 
+![image](https://github.com/Keshav7802/Hall-Booking-Management/assets/89742029/39138f99-c977-4cc3-9558-518f46f6f042)
+
 Given below is a general description of the various users who would be involved with the application
+
 | ID  | User Class / Actor Name      | Description / Actor’s Role                                                                                    |
 |-----|------------------------------|--------------------------------------------------------------------------------------------------------------|
 | U-1 | Developers, Maintainers      | Responsible for implementing modifications and updates to the application and handling maintenance tasks. They have access to non-graphical elements, including the database and hosting servers.  |
@@ -80,6 +85,8 @@ The Authentication Subsystem interacts with all other subsystems to ensure autho
 The Club, Event, Booking, and Ticket Management subsystems collaborate to facilitate event organization and ticket booking processes.
 The Booking Subsystem interacts with the Hall Subsystem to check hall availability and manage bookings.
 The IT Complaints Subsystem collaborates with the Booking Subsystem to record complaints associated with hall bookings and resolve them efficiently.
+![image](https://github.com/Keshav7802/Hall-Booking-Management/assets/89742029/83e954ad-a55a-484f-9ac3-2885ff1599f5)
+Diagram 3: Architecture Design - (Domain Level Partitioning)
 
 ## 3.2 Decomposition Description
 
@@ -142,91 +149,91 @@ Alphabetically list the system entities or major data along with their types and
 Given below is the data dictionary for the Hall Booking Management System, organized alphabetically: 
 
 * Booking 
-* * Description: Represents a booking made by a user for a specific event or hall. 
-* * Fields: 
-* * _id (ObjectId): Primary key, unique identifier for the booking.
-* * userID (ObjectId): Identifier of the user making the booking.
-* * eventID (ObjectId): Identifier of the booked event.
-* * status (String): Status of the booking request (e.g., "Pending", "Approved", "Rejected").
-* * bookingDateTime (Date): Date and time of the booking.
-* * approvalDateTime (Date): Date and time of approval.
-* * hallIDs (Array<ObjectId>): Array of hall IDs booked for the event. 
+Description: Represents a booking made by a user for a specific event or hall. 
+Fields: 
+_id (ObjectId): Primary key, unique identifier for the booking.
+userID (ObjectId): Identifier of the user making the booking.
+eventID (ObjectId): Identifier of the booked event.
+status (String): Status of the booking request (e.g., "Pending", "Approved", "Rejected").
+bookingDateTime (Date): Date and time of the booking.
+approvalDateTime (Date): Date and time of approval.
+hallIDs (Array<ObjectId>): Array of hall IDs booked for the event. 
 
 * Clubs
-* * Description: Represents clubs or academic communities within the institute. 
-* * Fields: 
-* * _id (ObjectId): Primary key, unique identifier for the club. 
-* * clubName (String): Name of the club.
-* * description (String): Description of the club.
+Description: Represents clubs or academic communities within the institute. 
+Fields: 
+_id (ObjectId): Primary key, unique identifier for the club. 
+clubName (String): Name of the club.
+description (String): Description of the club.
 
 * Event 
-* * Description: Represents an event organized by a club. 
-* * Fields: 
-* * _id (ObjectId): Primary key, unique identifier for the event.
-* * eventName (String): Name of the event.
-* * eventType (String): Type of the event (e.g., "Club Activity", "Guest Lecture", "Quiz").
-* * clubID (ObjectId): Identifier of the organizing club.
-* * purpose (String): Purpose or description of the event.
-* * startDateTime (Date): Start date and time of the event.
-* * endDateTime (Date): End date and time of the event.
-* * duration (Number): Duration of the event in minutes.
-* * ticketBooking (Boolean): Indicates if tickets can be booked for the event.
-* * ticketID (ObjectId): Identifier of the associated ticket.
+Description: Represents an event organized by a club. 
+Fields: 
+_id (ObjectId): Primary key, unique identifier for the event.
+eventName (String): Name of the event.
+eventType (String): Type of the event (e.g., "Club Activity", "Guest Lecture", "Quiz").
+clubID (ObjectId): Identifier of the organizing club.
+purpose (String): Purpose or description of the event.
+startDateTime (Date): Start date and time of the event.
+endDateTime (Date): End date and time of the event.
+duration (Number): Duration of the event in minutes.
+ticketBooking (Boolean): Indicates if tickets can be booked for the event.
+ticketID (ObjectId): Identifier of the associated ticket.
 
 * Hall
-* * Description: Represents a hall or room available for booking.
-* * Fields:
-* *  _id (ObjectId): Primary key, unique identifier for the hall.
-* * hallName (String): Name of the hall.
-* * block (String): Block where the hall is located.
-* * capacity (Number): Maximum capacity of the hall.
+Description: Represents a hall or room available for booking.
+Fields:
+ _id (ObjectId): Primary key, unique identifier for the hall.
+hallName (String): Name of the hall.
+block (String): Block where the hall is located.
+capacity (Number): Maximum capacity of the hall.
 
 * ITComplaints
-* * Description: Represents IT complaints associated with bookings.
-* * Fields:
-* * _id (ObjectId): Primary key, unique identifier for the complaint.
-* * bookingID (ObjectId): Identifier of the associated booking.
-* * hallID (ObjectId): Identifier of the associated hall.
-* * note (String): Note describing the IT complaint.
+Description: Represents IT complaints associated with bookings.
+Fields:
+_id (ObjectId): Primary key, unique identifier for the complaint.
+bookingID (ObjectId): Identifier of the associated booking.
+hallID (ObjectId): Identifier of the associated hall.
+note (String): Note describing the IT complaint.
 
 * Membership
-* * Description: Represents the membership of users in clubs.
-* * Fields:
-* * _id (ObjectId): Primary key, unique identifier for the membership.
-* * userID (ObjectId): Identifier of the user.
-* * clubID (ObjectId): Identifier of the club.
-* * positionOfResponsibility (String): Position of responsibility within the club (e.g., "Coordinator", "Representative", "Member").
+Description: Represents the membership of users in clubs.
+Fields:
+_id (ObjectId): Primary key, unique identifier for the membership.
+userID (ObjectId): Identifier of the user.
+clubID (ObjectId): Identifier of the club.
+positionOfResponsibility (String): Position of responsibility within the club (e.g., "Coordinator", "Representative", "Member").
 
 * Session
-* * Description: Represents user sessions for authentication.
-* * Fields:
-* *  _id (ObjectId): Primary key, unique identifier for the session.
-* * userID (ObjectId): Identifier of the associated user.
-* *  token (String): Session token for authentication.
-* * expirationTime (Date): Expiration time for the session token.
+Description: Represents user sessions for authentication.
+Fields:
+_id (ObjectId): Primary key, unique identifier for the session.
+userID (ObjectId): Identifier of the associated user.
+token (String): Session token for authentication.
+expirationTime (Date): Expiration time for the session token.
 
 * Ticket
-* * Description: Represents tickets available for booking.
-* * Fields:
-* * _id (ObjectId): Primary key, unique identifier for the ticket.
-* * ticketPrice (Number): Price of the ticket.
-* * totalTickets (Number): Total number of tickets available.
+Description: Represents tickets available for booking.
+Fields:
+_id (ObjectId): Primary key, unique identifier for the ticket.
+ticketPrice (Number): Price of the ticket.
+totalTickets (Number): Total number of tickets available.
 
 * TicketBooking
-* * Description: Represents the booking of tickets by users.
-* * Fields:
-* * _id (ObjectId): Primary key, unique identifier for the ticket booking.
-* * studentID (ObjectId): Identifier of the student booking the ticket.
-* * ticketID (ObjectId): Identifier of the booked ticket.
-* * bookingDateTime (Date): Date and time of the ticket booking.
+Description: Represents the booking of tickets by users.
+Fields:
+_id (ObjectId): Primary key, unique identifier for the ticket booking.
+studentID (ObjectId): Identifier of the student booking the ticket.
+ticketID (ObjectId): Identifier of the booked ticket.
+bookingDateTime (Date): Date and time of the ticket booking.
 
 * User
-* * Description: Represents system users.
-* * Fields:
-* * _id (ObjectId): Primary key, unique identifier for the user.
-* * username (String): User's username (email id) for authentication.
-* * password (String): User's password hash for authentication.
-* * userType (String): Type of user (e.g., “Admin”, "Student", "Faculty", "TA", "IT Staff").
+Description: Represents system users.
+Fields:
+_id (ObjectId): Primary key, unique identifier for the user.
+username (String): User's username (email id) for authentication.
+password (String): User's password hash for authentication.
+userType (String): Type of user (e.g., “Admin”, "Student", "Faculty", "TA", "IT Staff").
 
 This data dictionary outlines the major entities in the Hall Booking Management System along with their respective fields and descriptions. Each entity is represented as a collection in MongoDB, and documents within these collections store specific instances of data for each entity.
 
@@ -234,43 +241,70 @@ This data dictionary outlines the major entities in the Hall Booking Management 
 
 ## Authentication Subsystem:
 
+User Authentication:
 
-### User Authentication:
 PDL:
+
+![image](https://github.com/Keshav7802/Hall-Booking-Management/assets/89742029/37536b7c-4850-44f3-8dd4-1f610c5f28ac)
+
 Description: This function verifies user credentials by checking the username and password against the stored records. If the credentials are valid, it generates a session token and stores it for the user's session.
-Club Subsystem:
 
+### Club Subsystem:
 
-### Club Creation:
+Club Creation:
+
 PDL:
+
+![image](https://github.com/Keshav7802/Hall-Booking-Management/assets/89742029/da0d3ca2-aaa4-466a-ac26-05e4a2d0ff0c)
 
 Description: This function allows administrators to create new clubs within the system by providing the club name and description. It creates a new club record in the database.
 
 ### Booking Subsystem:
+
 Event Creation:
+
 PDL:
+
+![image](https://github.com/Keshav7802/Hall-Booking-Management/assets/89742029/be284668-3b2a-48d8-8d9f-cf18c2728b76)
+
 Description: This function allows users to create events within the system. It creates a new event record in the database with the provided details such as event name, type, organizing club ID, purpose, start date and time, end date and time, duration, and ticket booking availability.
 
 ### Hall Booking for Event:
+
 PDL:
+
+![image](https://github.com/Keshav7802/Hall-Booking-Management/assets/89742029/14688f76-fb57-4b85-9918-70304b26d8ec)
+
 Description: This function enables users to book halls for a specific event. It first checks if the event exists in the system. If the event exists, it iterates through the list of hall IDs provided by the user, checks the availability of each hall for the event, and creates bookings for available halls, marking them as pending for admin approval.
 
 
 ### Ticket Management Subsystem:
 Ticket Booking:
+
 PDL:
+
+![image](https://github.com/Keshav7802/Hall-Booking-Management/assets/89742029/64faa432-8013-4baa-af92-904a66e3730b)
+
 Description: This function allows students to book tickets for events. It checks if tickets are available for the specified event and ticket type, creates a ticket booking record, and decrements the available ticket count.
 
 
 ### Hall Subsystem:
 Hall Availability Check:
+
 PDL:
+
+![image](https://github.com/Keshav7802/Hall-Booking-Management/assets/89742029/9b0ef3f0-58ca-40cd-8699-385b3a657a89)
+
 Description: This function checks the availability of a hall for a specified event. It retrieves event details and hall availability information from the database and returns true if the hall is available, otherwise false.
 
 
 ### IT Complaints Subsystem:
 IT Complaint Filing:
+
 PDL:
+
+![image](https://github.com/Keshav7802/Hall-Booking-Management/assets/89742029/798f0c76-3ca2-40af-8f5d-16098cc0ef05)
+
 Description: This function allows users to file IT complaints associated with hall bookings. It creates a new IT complaint record in the database with the provided details.
 
 
