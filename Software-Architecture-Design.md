@@ -51,16 +51,11 @@ Diagram 1: Data Flow Diagram
 Diagram 2: Targeted Users for our application
 
 Given below is a general description of the various users who would be involved with the application
-
 | ID  | User Class / Actor Name      | Description / Actor’s Role                                                                                    |
 |-----|------------------------------|--------------------------------------------------------------------------------------------------------------|
-| U-1 | Developers, Maintainers      | Responsible for implementing modifications and updates to the application and handling maintenance tasks.    |
-|     |                              | They have access to non-graphical elements, including the database and hosting servers.                      |
-|-----|------------------------------|--------------------------------------------------------------------------------------------------------------|
+| U-1 | Developers, Maintainers      | Responsible for implementing modifications and updates to the application and handling maintenance tasks. They have access to non-graphical elements, including the database and hosting servers.  |
 | U-2 | Admin Staff                  | Authorized to approve and manage all requests for booking various halls. They can view overview statistics.  |
-|-----|------------------------------|--------------------------------------------------------------------------------------------------------------|
 | U-3 | Professors/Teaching Assistants, Club Representatives | Can request booking of halls for quizzes and other academic purposes based on asset information.  |
-|-----|------------------------------|--------------------------------------------------------------------------------------------------------------|
 | U-5 | Normal Student               | Can view their weekly calendar and upcoming events to register for proper weekly planning.                    |
 
 The U-1 class users must receive comprehensive documentation covering the entire codebase, enabling them to maintain the application actively. This documentation should encompass details about the hosting platform, the Express server, and the React application. Additionally, suitable test files should be provided to preserve prior functionality.
