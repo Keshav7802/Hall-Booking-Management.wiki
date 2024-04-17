@@ -77,7 +77,7 @@ Checking the GET request and its response code.
 * Test cases to mock the authentication middleware to simulate a request with valid or invalid authentication credentials.
 * Assertion will be that middleware correctly verifies the authentication credentials and either allows or denies access to the requested route.
 
-## 2. INTERGRATION TESTS
+## 3. INTEGRATION TESTS
 ### Test cases on verifying booking creation:
 The aim is to:
 * Send a POST request to the create booking API route with valid booking data.
