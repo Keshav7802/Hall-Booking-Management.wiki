@@ -48,6 +48,9 @@ The SRS serves as a detailed guide for the hall booking application, outlining r
 In the “Hall Booking Management System”, we will have a user interface for the admin staff, professors, club representatives and normal students. The user can log in to their accounts. Depending on the user, all other utilities will be decided for the interface. The representatives and professors can request specific empty halls, and the admin will be able to approve and provide permission for the requested time frame. The system will take care of the details and availability of every room, hall or other space in IIT Ropar. It will facilitate the search of spaces or events by providing search functionality. The search will be based on various categories, i.e., room number, block, hall name, or room occupancy. For events, it will be the name of the organizing club, event title, or day. Further, the college admin can add rooms and halls if available. Users will have passwords to access their respective accounts.
 
 Diagram 1: Targeted Users for our application
+
+![image](https://github.com/Keshav7802/Hall-Booking-Management/assets/89742029/39138f99-c977-4cc3-9558-518f46f6f042)
+
 ## 2.2 Product Functions
 The primary functions that the application provides can be described as follows -
 
@@ -60,6 +63,8 @@ The primary functions that the application provides can be described as follows 
 The below Data Flow Diagram clearly shows various processes associated with the project and how the data flows between all the entities -
 
 Diagram 2: Data Flow Diagram
+
+![image](https://github.com/Keshav7802/Hall-Booking-Management/assets/89742029/59e4de9a-6fd6-491b-9ccb-38edeb2f5068)
 
 ## 2.3 User Classes and Characteristics
 ### 2.3.1 General User Description (add the content of user actions)
@@ -106,16 +111,37 @@ Hosting - (To be decided)
 
 ***
 
-# 3. External Interface Requirements (will be done later)
+# 3. External Interface Requirements 
 ## 3.1 User Interfaces
 ### 3.1.1. Admin Interface
+![Admin DashBoard](https://github.com/Keshav7802/Hall-Booking-Management/assets/89742029/5c33dd57-b274-4a93-a0c8-2daed5c1ab8a)
+Admin Dashboard
+![Admin Requests](https://github.com/Keshav7802/Hall-Booking-Management/assets/89742029/f39b166b-f4bf-4a3a-a971-b7e352a88e24)
+Admin Requests Page
 ### 3.1.2. Professor/Student Interface 
-## 3.2 Software Interfaces
-### 3.2.1. Web Interface
-### 3.2.2. Client - Server System
-### 3.2.3. Database 
+![Landing Page](https://github.com/Keshav7802/Hall-Booking-Management/assets/89742029/2ba67c10-8b1d-420e-8332-e2e6de5214ea)
+Landing Page
 
+![Register](https://github.com/Keshav7802/Hall-Booking-Management/assets/89742029/85239571-2858-4c29-a3c9-ff4979847683)
+Register
 
+![Login](https://github.com/Keshav7802/Hall-Booking-Management/assets/89742029/e8460460-ea57-4972-9742-a3814b4521b3)
+Login
+
+![Hall Availability](https://github.com/Keshav7802/Hall-Booking-Management/assets/89742029/6041b2bf-0b29-4cd5-b637-ce2ad7c155ab)
+Hall Availability Monthly
+
+![Hall Availability 2](https://github.com/Keshav7802/Hall-Booking-Management/assets/89742029/b76b3c0a-5774-4aed-9dcf-f47f9648d737)
+Hall Availability Weekly
+
+![Hall Bookings](https://github.com/Keshav7802/Hall-Booking-Management/assets/89742029/3850051f-cc3c-40a1-9c60-004edd826692)
+Hall Bookings
+
+![Booking Form](https://github.com/Keshav7802/Hall-Booking-Management/assets/89742029/687e1aae-a4ef-44cc-bfe6-8fe33fa642c9)
+Booking Form
+
+![Booking Status](https://github.com/Keshav7802/Hall-Booking-Management/assets/89742029/7f32e149-c6e5-44c3-aa01-be03281ce767)
+Booking Status
 ***
 
 # 4. Other Nonfunctional Requirements 
